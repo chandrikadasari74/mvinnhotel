@@ -1,0 +1,10 @@
+Options -MultiViews -Indexes
+RewriteEngine On
+# /page runs page.php when that file exists
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^([^.]+)$ $1.php [L]
+# everything else goes to the React website
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule . /index.html [L]

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0F1B33" />
+    <title>M Vinn Hotel | Comfortable rooms, restaurant and warm hospitality</title>
+    <meta name="description" content="M Vinn Hotel offers comfortable AC and non-AC rooms, a full restaurant, free Wi-Fi, parking and 24/7 front desk. Book your stay on WhatsApp." />
+    <link rel="canonical" href="https://mvinnhotel.in/" />
+
+    <!-- Open Graph / social sharing (WhatsApp, Facebook) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="M Vinn Hotel" />
+    <meta property="og:title" content="M Vinn Hotel | Rooms, restaurant and warm hospitality" />
+    <meta property="og:description" content="Comfortable rooms, a fine restaurant and friendly service under one roof. Book on WhatsApp." />
+    <meta property="og:url" content="https://mvinnhotel.in/" />
+    <meta property="og:image" content="https://mvinnhotel.in/images/hero.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Serif+Devanagari:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="preload" as="image" href="/images/hero-sm.webp" fetchpriority="high" />
+
+    <script>
+      // Set theme before the page paints (no flash)
+      try {
+        var t = localStorage.getItem("theme") ||
+          (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Please enable JavaScript to view M Vinn Hotel. Call us to book your stay.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
